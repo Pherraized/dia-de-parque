@@ -1,0 +1,20 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Día de parque</title><meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#D9F2FF"><meta name="description" content="Mapa, atracciones y avisos para el grupo"><meta property="og:title" content="Día de parque 🎢"><meta property="og:description" content="Mapa, atracciones, espectáculos y avisos para el grupo. Ábrela e instálala."><meta property="og:type" content="website"><meta property="og:url" content="https://pherraized.github.io/dia-de-parque/"><meta property="og:image" content="https://pherraized.github.io/dia-de-parque/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Parque">
+<link rel="stylesheet" href="app.css"></head><body>
+<main>
+<section id="t-mapa" class="tab on"><div id="map"><img id="layer" src="mapa.webp" alt="" draggable="false"><div id="pins"></div></div>
+<div id="chips"></div><button id="locate">📍 Dónde estoy</button><div id="mapmsg" role="status"></div></section>
+<section id="t-lista" class="tab pad"><h1>Atracciones</h1><input id="q" type="search" placeholder="Buscar atracción" aria-label="Buscar atracción"><div id="filters"></div><div id="list"></div></section>
+<section id="t-shows" class="tab pad"><h1>Espectáculos</h1><p class="sub">Horario oficial de diciembre. Puede cambiar.</p><div id="shows"></div></section>
+<section id="t-avisar" class="tab pad"><h1>Avisar al grupo</h1><p class="sub">Se abre WhatsApp con el mensaje escrito. Elige vuestro grupo y dale a enviar.</p>
+<button class="big here" id="b-here">📍 Estoy aquí</button><button class="big meet" id="b-meet">🤝 Nos vemos en…</button><button class="big food" id="b-food">🍔 Tengo hambre</button><button class="big home" id="b-ok">👍 Todo bien</button>
+<button class="big help" id="b-help">🆘 Necesito ayuda</button><a class="call" href="tel:112">Emergencia de verdad: llamar al 112</a></section>
+<section id="t-yo" class="tab pad"><div id="me"></div></section>
+</main>
+<nav><button data-t="mapa" class="on"><i>🗺️</i>Mapa</button><button data-t="lista"><i>🎢</i>Montar</button><button data-t="shows"><i>🎄</i>Shows</button><button data-t="avisar"><i>💬</i>Avisar</button><button data-t="yo"><i id="navme">🙂</i>Yo</button></nav>
+<dialog id="dlg"></dialog>
+<script src="data.js"></script><script src="app.js"></script></body></html>
